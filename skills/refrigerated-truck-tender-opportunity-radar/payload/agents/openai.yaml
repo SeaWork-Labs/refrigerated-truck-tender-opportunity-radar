@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "冷藏车招投标采购机会雷达"
+display_name_en: "Refrigerated Truck Tender Opportunity Radar"
+short_description: "查询冷藏车整车、冷藏厢体、车载制冷装置与温层监控招投标采购机会，按车辆类别与采购形态分层整理。"
+description: "查询冷藏车招投标采购机会，覆盖冷藏保温车与冷冻车整车、冷藏厢体与保温厢、车载制冷机组、冷藏半挂车与冷藏集装箱、车载温层监控及底盘专用装置；按整车、成套改装、单机装置、配件耗材、维修改造分层，依据原文整理温层、制冷方式、载重与厢体规格、采购阶段、资质工期、金额口径与原文证据；默认全国近30个自然日第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $refrigerated-truck-tender-opportunity-radar 查询与整理冷藏车招投标采购机会；默认全国近30个自然日第1页，可按地区、车辆类别、采购形态和排除条件调整，缺密钥时停止接口调用并给出开通指引。"
+examples_zh:
+  - "查全国近30天冷藏车、冷冻车与冷藏保温厢体招投标采购项目，先看第1页。"
+  - "查车载制冷机组、冷藏半挂车与温层监控采购，区分整车、成套改装与单机装置分项。"
+  - "分析近6个月冷藏车中标线索，说明温层、制冷方式、载重规格和金额口径。"
+examples_en:
+  - "Find nationwide refrigerated trucks, freezer trucks and insulated body tenders from the past 30 days, starting with page one."
+  - "Find truck refrigeration units, refrigerated semi-trailers and temperature monitoring, separating complete vehicles, kit conversion and single units."
+  - "Analyze six months of refrigerated truck awards by temperature zone, refrigeration type, payload spec and amount basis."
+interface:
+  display_name: "冷藏车招投标采购机会雷达"
+  short_description: "查询冷藏车整车、冷藏厢体、车载制冷装置与温层监控招投标采购机会，按车辆类别与采购形态分层整理。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $refrigerated-truck-tender-opportunity-radar 查询冷藏车招投标采购机会，并按车辆类别与采购形态分层整理。"
